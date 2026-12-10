@@ -7,7 +7,7 @@ return {
   },
   opts = {
     theme = "auto",
-    show_modified = true,
+    show_modified = false,
     attach_navic = true,
     show_dirname = true,
     show_basename = true,
